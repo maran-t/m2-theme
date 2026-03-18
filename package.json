@@ -1,0 +1,35 @@
+{
+  "name": "m2-theme",
+  "displayName": "M2 Theme",
+  "description": "A modern ultra-dark theme inspired by IntelliJ Darcula with vibrant, eye-friendly syntax colors.",
+  "version": "1.0.0",
+  "publisher": "MaranT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "MSquare Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/m2-dark.json"
+      }
+    ]
+  },
+  "keywords": [
+    "dark",
+    "theme",
+    "modern",
+    "msquare",
+    "m2 theme"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maran-t/m2-theme"
+  },
+  "icon": "icon.png"
+}
