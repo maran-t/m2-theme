@@ -2,7 +2,7 @@
   "name": "m2-theme",
   "displayName": "M2 Theme",
   "description": "A modern ultra-dark theme inspired by IntelliJ Darcula with vibrant, eye-friendly syntax colors.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "MaranT",
   "engines": {
     "vscode": "^1.80.0"

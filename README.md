@@ -2,6 +2,8 @@
 
 A modern ultra-dark VS Code theme with vibrant, eye-friendly syntax colors.
 
+![M2 Dark Theme](snap1.jpg)
+
 ## Features
 
 - **Ultra-dark UI** — Near-black backgrounds for a sleek, modern look
@@ -36,7 +38,7 @@ A modern ultra-dark VS Code theme with vibrant, eye-friendly syntax colors.
    ```
 
 2. Restart VS Code
-3. Open Command Palette (`Ctrl+Shift+P`) → **"Color Theme"** → Select **"M2 Dark"**
+3. Open Command Palette (`Ctrl+Shift+P`) → **"Color Theme"** → Select **"MSquare Dark"**
 
 ## Package as VSIX (optional)
 
